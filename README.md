@@ -1,5 +1,7 @@
 # MIPS Instruction Simulator
 
+**Joint project by [Emre Yel](https://github.com/EmreYel141202) and [Beril Akoğuz](https://github.com/berilakoguz).**
+
 Step through MIPS assembly and inspect register changes, machine code and control flow in a Java Swing debugger.
 
 ![MIPS Instruction Simulator running on the desktop](docs/preview.png)
